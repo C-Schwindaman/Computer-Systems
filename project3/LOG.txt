@@ -1,0 +1,13 @@
+Process 1: Ready -> Running
+Hardware Interrupt: Timer interval
+Process 1: Running -> Ready
+Process 2: Ready -> Running
+Software Interrupt: NETWORK 3
+Process 2: Running -> Blocked
+Process 1: Ready -> Running
+Process 2: Blocked -> Ready
+Software Interrupt: TERMINATE 
+Process 1: Running -> Halted
+Process 2: Ready -> Running
+Software Interrupt: TERMINATE 
+Process 2: Running -> Halted
